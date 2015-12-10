@@ -27,8 +27,8 @@ Note that there is a certain amount of type-safety lost in the implicit conversi
     A.B[].C
 
 # Axis Specification
-Although CQL provides the ability to construct a list of elements from each attribute of a structured value, doing so requires long-handing the full set of attributes. FHIRPath, on the other hand, allows axis specifications of "*" and "**" to construct a list of elements consisting of all children, and all children recursively.
-To support this fully within CQL, you would have to introduce either dynamic typing and run-time axis operators, or restrict the invocation to cases where the type was known (i.e. compile-time error to invoke * or ** on a generic type).
+Although CQL provides the ability to construct a list of elements from each attribute of a structured value, doing so requires long-handing the full set of attributes. FHIRPath, on the other hand, allows axis specifications of "\*" and "\*\*" to construct a list of elements consisting of all children, and all children recursively.
+To support this fully within CQL, you would have to introduce either dynamic typing and run-time axis operators, or restrict the invocation to cases where the type was known (i.e. compile-time error to invoke \* or \*\* on a generic type).
 However, an implementation of FHIRPath that used a dynamic language as the engine would not need this, and a full CQL implementation could support axis invocation as a short-hand for a list selector expansion of the object:
 
     Patient.*
