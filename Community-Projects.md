@@ -13,7 +13,7 @@ This page lists known community projects related to Clinical Quality Language. I
 
 # CQL Translation Service
 
-* https://github.com/cqframework/cql-translation-service
+* https://github.com/cqframework/cql-translation-service: RESTful service for translating CQL to ELM
 
 # Java Execution Engine
 
@@ -22,13 +22,15 @@ This page lists known community projects related to Clinical Quality Language. I
 # CQL Execution Service
 
 * https://github.com/dbcg/cql-execution-service
+* https://github.com/AHRQ-CDS/AHRQ-CDS-Connect-CQL-SERVICES: Expose CQL via Custom-API or CDS Hooks interface (built on JavaScript CQL Execution Engine)
 
 # Atom Plugin
 
 * https://github.com/cqframework/atom-cql-support
 
-# CDS Connect Repository
+# CDS Connect
 
-* https://cds.ahrq.gov/
-* https://cds.ahrq.gov/authoring/
+* https://cds.ahrq.gov/: Repository of CDS including CQL-based artifacts
+* https://cds.ahrq.gov/authoring/: CDS Authoring Tool capable of exporting FHIR-based CQL logic
+* https://github.com/AHRQ-CDS/AHRQ-CDS-Connect-Authoring-Tool: CDS Authoring Tool Source Code
 
