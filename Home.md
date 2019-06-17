@@ -4,4 +4,4 @@ Clinical Quality Language (CQL) is an HL7 specification that allows for the expr
 
 [HL7 Clinical Quality Language Project](https://confluence.hl7.org/display/CDS/Clinical+Quality+Language)
 
-[Community Projects](Community_Projects)
+[Community Projects](Community-Projects)
