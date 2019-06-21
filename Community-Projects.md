@@ -37,3 +37,4 @@ This page lists known community projects related to Clinical Quality Language. I
 # FHIR Server with internal CQL Evaluation Engine
 
 * https://github.com/life-research/blaze
+* https://github.com/dbcg/cqf-ruler: HAPI FHIR server plugin to enable CQL evaluation and Clinical Reasoning functionality
