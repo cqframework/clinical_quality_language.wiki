@@ -21,7 +21,7 @@ This page lists known community projects related to Clinical Quality Language. I
 
 # CQL Execution Service
 
-* https://github.com/dbcg/cql-execution-service
+* https://github.com/dbcg/cql_execution_service
 * https://github.com/AHRQ-CDS/AHRQ-CDS-Connect-CQL-SERVICES: Expose CQL via Custom-API or CDS Hooks interface (built on JavaScript CQL Execution Engine)
 
 # Atom Plugin
