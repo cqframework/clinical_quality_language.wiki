@@ -34,3 +34,6 @@ This page lists known community projects related to Clinical Quality Language. I
 * https://cds.ahrq.gov/authoring/: CDS Authoring Tool capable of exporting FHIR-based CQL logic
 * https://github.com/AHRQ-CDS/AHRQ-CDS-Connect-Authoring-Tool: CDS Authoring Tool Source Code
 
+# FHIR Server with internal CQL Evaluation Engine
+
+* https://github.com/life-research/blaze
