@@ -38,10 +38,11 @@ This page lists known community projects related to Clinical Quality Language. I
 
 * https://github.com/AHRQ-CDS/CQL-Testing-Framework
 
-# FHIR Server with internal CQL Evaluation Engine
+# CQL Server-side Functionality
 
 * https://github.com/life-research/blaze
 * https://github.com/dbcg/cqf-ruler: HAPI FHIR server plugin to enable CQL evaluation and Clinical Reasoning functionality
+* https://github.com/PheMA/cql-on-omop: Translates CQL (ELM) to OMOP for evaluation against an OHDSI repository
 
 # CQL Tooling
 
