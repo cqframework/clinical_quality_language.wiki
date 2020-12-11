@@ -59,6 +59,7 @@ NOTE: Model Info for versions `3.0.0` and `4.0.0` is still available for backwar
 |[MessageDefinition](http://hl7.org/fhir/MessageDefinition.html)|event|
 |[Observation](http://hl7.org/fhir/Observation.html)|code|
 |[OperationOutcome](http://hl7.org/fhir/OperationOutcome.html)|issue.code|
+|[Patient](http://hl7.org/fhir/Patient.html)|N/A|
 |[PractitionerRole](http://hl7.org/fhir/PractitionerRole.html)|code|
 |[Procedure](http://hl7.org/fhir/Procedure.html)|code|
 |[ProcedureRequest](http://hl7.org/fhir/ProcedureRequest.html)|code|
