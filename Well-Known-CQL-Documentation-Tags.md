@@ -35,9 +35,13 @@ A code that provides meaning for the construct.
 
 ```
 /*
-@code: http://snomed.info/sct|12345
+@code: http://snomed.info/sct#12345
 */
 ```
+
+On whether to use a slash, a hash, or a pipe, note that using a pipe is the mechanism used in code-valued parameters in FHIR search strings, however, hash is the mechanism used in [this](https://jira.hl7.org/browse/FHIR-30433) proposal, as well as FHIR Shorthand, and avoids the issue of ambiguous meaning of the pipe qualified value (canonical artifact version or code in the code system?)
+
+Discussed on CDS committee, maybe hash is more appropriate? (Not ambiguous)
 
 
 
