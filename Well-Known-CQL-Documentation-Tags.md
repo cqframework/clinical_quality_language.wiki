@@ -35,7 +35,7 @@ A code that provides meaning for the construct.
 
 ```
 /*
-@code: http://snomed.info/sct#12345
+@code: http://snomed.info/sct|12345
 */
 ```
 
