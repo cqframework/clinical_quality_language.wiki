@@ -17,17 +17,30 @@ define function "CumulativeDuration"(Intervals List<Interval<DateTime>>):
 
 ## Tag Index
 
+### allowFluent
+
+`true` or `false`, indicates whether functions defined in the library are allowed to be accessed as "fluent" functions (i.e. invoked as object-oriented style methods with the first argument applied as the target of the invocation). This tag is used in the FHIRHelpers library to provide support for externally implemented FHIRPath functions that must be backwards compatible with the 1.4 translator, where fluent invocation of FHIRPath functions was implicit.
+
+**Applicable on:** library
+
 ### author
 
 Describes the author of the construct.
+
+**Applicable on:** any top-level element
 
 ### description
 
 A short description of the construct.
 
+**Applicable on:** any top-level element
+
 ### comment
 
 A longer comment.
+
+**Applicable on:** any top-level element
+
 
 ### code
 
@@ -43,5 +56,6 @@ On whether to use a slash, a hash, or a pipe, note that using a pipe is the mech
 
 Discussed on CDS committee, maybe hash is more appropriate? (Not ambiguous)
 
+**Applicable on:** any top-level element
 
 
