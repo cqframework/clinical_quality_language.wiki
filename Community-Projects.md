@@ -2,8 +2,8 @@ This page lists known community projects related to Clinical Quality Language. I
 
 The projects are divided into two broad categories, tooling and content development:
 
-* Tooling: Projects related to implementation of CQF projects (such as translators, engines, publication tooling, etc)
-* Content: Projects that are using CQF-related standards to build content
+* [Tooling](#tooling): Projects related to implementation of CQF projects (such as translators, engines, publication tooling, etc)
+* [Content](#content): Projects that are using CQF-related standards to build content
 
 ## Tooling
 
