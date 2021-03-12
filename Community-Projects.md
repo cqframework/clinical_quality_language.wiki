@@ -59,6 +59,10 @@ The projects are divided into two broad categories, tooling and content developm
 
 The projects listed here provide a catalog of known CQF-related content development projects. The projects listed here are all independently funded and managed.
 
+### CQF Common
+
+* [CQF Common](http://build.fhir.org/ig/cqframework/cqf/) - Common CQF Assets (FHIRHelpers, FHIR-ModelInfo, etc)
+
 ### Opioid Prescribing Guideline
 
 * [Opioid Milligram Morphine Equivalent Calculator](https://github.com/cqframework/opioid-mme-r4)
