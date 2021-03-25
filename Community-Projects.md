@@ -90,5 +90,7 @@ The projects listed here provide a catalog of known CQF-related content developm
 * [WHO Family Planning](https://github.com/who-int/fp-cds)
 * [WHO Sexually Transmitted Infections](https://github.com/who-int/sti-cds)
 
+### Oregon Health Sciences University Hypertension Management
 
+* [Hypertension Management Implementation Guide](https://github.com/OHSUCMP/htnu18ig)
 
