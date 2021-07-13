@@ -86,10 +86,10 @@ The projects listed here provide a catalog of known CQF-related content developm
 
 ### WHO SMART Guidelines
 
-* [WHO Core](https://github.com/who-int/core)
-* [WHO Antenatal Care](https://github.com/who-int/anc-cds)
-* [WHO Family Planning](https://github.com/who-int/fp-cds)
-* [WHO Sexually Transmitted Infections](https://github.com/who-int/sti-cds)
+* [WHO Core](https://github.com/WorldHealthOrganization/smart-core)
+* [WHO Antenatal Care](https://github.com/WorldHealthOrganization/smart-anc)
+* [WHO Family Planning](https://github.com/WorldHealthOrganization/smart-fp)
+* [WHO Sexually Transmitted Infections](https://github.com/WorldHealthOrganization/smart-sti)
 
 ### Oregon Health Sciences University Hypertension Management
 
