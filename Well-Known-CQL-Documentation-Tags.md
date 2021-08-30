@@ -58,4 +58,13 @@ Discussed on CDS committee, maybe hash is more appropriate? (Not ambiguous)
 
 **Applicable on:** any top-level element
 
+### seealso
+A link to additional documentation for the element.
 
+```
+/*
+@seealso: [Cumulative MedicationDuration](http://https://github.com/cqframework/CQL-Formatting-and-Usage-Wiki/blob/master/Source/Libraries/CumulativeMedicationDuration-1.0.000.md)
+*/
+```
+
+**Applicable on:** any top-level element
