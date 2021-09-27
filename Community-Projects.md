@@ -35,6 +35,10 @@ The projects are divided into two broad categories, tooling and content developm
 
 * https://github.com/cqframework/atom-cql-support
 
+### VS Code Plugin
+
+* https://github.com/cqframework/vscode-cql
+
 ### CDS Connect
 
 * https://cds.ahrq.gov/: Repository of CDS including CQL-based artifacts
