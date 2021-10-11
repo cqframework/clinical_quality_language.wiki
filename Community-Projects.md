@@ -26,6 +26,11 @@ The projects are divided into two broad categories, tooling and content developm
 
 * https://github.com/dbcg/cql_engine
 
+### CQL-based Capabilities
+
+* https://www.npmjs.com/package/encender: JS implementation of $apply
+* https://github.com/dbcg/cql-evaluator: Java implementation of $cql, $evaluate, $evaluate-measure, and $apply
+
 ### CQL Execution Service
 
 * https://github.com/dbcg/cql_execution_service
