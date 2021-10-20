@@ -64,6 +64,7 @@ The projects are divided into two broad categories, tooling and content developm
 ### CQL Tooling
 
 * https://github.com/cqframework/cqf-tooling: Tooling to support CQL library tooling and other handy utilities related to CQL-based FHIR content
+* https://github.com/projecttacoma/fhir-patient-generator: Tooling to generate FHIR patients for eCQM testing
 
 ## Content
 
