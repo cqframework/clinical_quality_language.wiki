@@ -21,6 +21,8 @@ define function "CumulativeDuration"(Intervals List<Interval<DateTime>>):
 
 `true` or `false`, indicates whether functions defined in the library are allowed to be accessed as "fluent" functions (i.e. invoked as object-oriented style methods with the first argument applied as the target of the invocation). This tag is used in the FHIRHelpers library to provide support for externally implemented FHIRPath functions that must be backwards compatible with the 1.4 translator, where fluent invocation of FHIRPath functions was implicit.
 
+> NOTE: This tag is only required for backwards-compatibility applications. It is not required to be present to make use of fluent functions in a 1.5 library and should NOT be used in those cases, as it is effectively enabling the 1.5 feature of fluent functions in 1.4 CQL.
+
 **Applicable on:** library
 
 ### author
@@ -41,7 +43,6 @@ A longer comment.
 
 **Applicable on:** any top-level element
 
-
 ### code
 
 A code that provides meaning for the construct.
@@ -58,6 +59,44 @@ Discussed on CDS committee, maybe hash is more appropriate? (Not ambiguous)
 
 **Applicable on:** any top-level element
 
+### extension
+
+A canonical `url` (typically version-independent) that specifies the extension that this function is provided access to. Typically used on fluent functions to provide documentation of the extension being surfaced.
+
+```
+/*
+@description: Surfaces the [birthsex](http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex) extension defined in USCore.
+@comment: This function returns the value of the birthsex extension as a code
+@extension: http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex
+*/
+define fluent function birthsex(patient Patient):
+  FC.Extension(patient, 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex').value as code
+```
+
+**Applicable on:** function definitions
+
+### profile
+
+A canonical `url` (typically version-independent) that specifies the profile that this expression is referencing. Typically used on expression definitions to provide documentation of the intended profile being referenced (in the absence of a derived model info file).
+
+```
+// QICoreMedicationRequest
+// @profile: http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-medicationrequest
+define MedicationRequest:
+  [MedicationRequest] R
+    where R.status in { 'active', 'on-hold', 'completed', 'draft' }
+      and R.doNotPerform is not true
+
+// QICoreMedicationNotRequested
+// @profile: http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-mednotrequested
+define MedicationNotRequested:
+  [MedicationRequest] R
+    where R.status = 'completed'
+      and R.doNotPerform is true
+```
+
+**Applicable on:** expression definitions
+
 ### seealso
 A link to additional documentation for the element.
 
@@ -68,3 +107,4 @@ A link to additional documentation for the element.
 ```
 
 **Applicable on:** any top-level element
+
