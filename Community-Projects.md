@@ -60,6 +60,7 @@ The projects are divided into two broad categories, tooling and content developm
 * https://github.com/dbcg/cqf-ruler: HAPI FHIR server plugin to enable CQL evaluation and Clinical Reasoning functionality
 * https://github.com/PheMA/cql-on-omop: Translates CQL (ELM) to OMOP for evaluation against an OHDSI repository
 * https://github.com/DBCG/spark-cql-fhir: Demonstration of a Spark-CQL pipeline
+* https://github.com/IBM/FHIR: An open source FHIR server implementation that includes CQL and Clinical Reasoning functionality
 
 ### CQL Tooling
 
