@@ -30,6 +30,7 @@ The projects are divided into two broad categories, tooling and content developm
 
 * https://www.npmjs.com/package/encender: JS implementation of $apply
 * https://github.com/dbcg/cql-evaluator: Java implementation of $cql, $evaluate, $evaluate-measure, and $apply
+* https://github.com/google/android-fhir#workflow-library: Android FHIR SDK support for $evaluate-measure and $apply
 
 ### CQL Execution Service
 
