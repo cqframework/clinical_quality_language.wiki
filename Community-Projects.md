@@ -74,7 +74,7 @@ The projects listed here provide a catalog of known CQF-related content developm
 
 ### CQF Common
 
-* [CQF Common](http://github.com/cqframework/cqf) - Common CQF Assets (FHIRHelpers, FHIR-ModelInfo, etc) ([publication](http://fhir.org/guides/cqf/common))
+* [CQF Common](http://github.com/cqframework/cqf) - Common CQF Assets (FHIRHelpers, FHIR-ModelInfo, etc) ([published](http://fhir.org/guides/cqf/common))
 
 ### Opioid Prescribing Guideline
 
