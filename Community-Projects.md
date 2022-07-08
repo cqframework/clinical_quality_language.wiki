@@ -74,11 +74,11 @@ The projects listed here provide a catalog of known CQF-related content developm
 
 ### CQF Common
 
-* [CQF Common](http://build.fhir.org/ig/cqframework/cqf/) - Common CQF Assets (FHIRHelpers, FHIR-ModelInfo, etc)
+* [CQF Common](http://github.com/cqframework/cqf) - Common CQF Assets (FHIRHelpers, FHIR-ModelInfo, etc) ([publication](http://fhir.org/guides/cqf/common))
 
 ### Opioid Prescribing Guideline
 
-* [Opioid Milligram Morphine Equivalent Calculator](https://github.com/cqframework/opioid-mme-r4)
+* [Opioid Milligram Morphine Equivalent Calculator](https://github.com/cqframework/opioid-mme-r4) ([published](http://fhir.org/guides/cdc/opioid-mme-r4))
 * [Opioid Prescribing Implementation Guide (STU3)](https://github.com/cqframework/opioid-cds)
 * [Opioid Prescribing Implementation Guide (R4)](https://github.com/cqframework/opioid-cds-r4)
 
