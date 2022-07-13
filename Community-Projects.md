@@ -37,13 +37,12 @@ The projects are divided into two broad categories, tooling and content developm
 * https://github.com/dbcg/cql_execution_service
 * https://github.com/AHRQ-CDS/AHRQ-CDS-Connect-CQL-SERVICES: Expose CQL via Custom-API or CDS Hooks interface (built on JavaScript CQL Execution Engine)
 
-### Atom Plugin
+### CQL Authoring
 
-* https://github.com/cqframework/atom-cql-support
-
-### VS Code Plugin
-
-* https://github.com/cqframework/vscode-cql
+* https://github.com/Path-Check/cql-editor-app: Android CQL compiler
+* https://github.com/DBCG/cql_runner: Web-based CQL Authoring
+* https://github.com/cqframework/atom-cql-support: Atom IDE plugin
+* https://github.com/cqframework/vscode-cql: VS Code IDE plugin
 
 ### CDS Connect
 
