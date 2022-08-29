@@ -41,8 +41,9 @@ The projects are divided into two broad categories, tooling and content developm
 
 * https://github.com/Path-Check/cql-editor-app: Android CQL compiler
 * https://github.com/DBCG/cql_runner: Web-based CQL Authoring
-* https://github.com/cqframework/atom-cql-support: Atom IDE plugin
+* https://github.com/cqframework/atom-cql-support: Atom IDE plugin (deprecated, use the VS Code plugin instead)
 * https://github.com/cqframework/vscode-cql: VS Code IDE plugin
+* https://sandbox.cqlab.io/: Web-based CQL and clinical reasoning artifact authoring environment
 
 ### CDS Connect
 
