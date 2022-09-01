@@ -111,6 +111,8 @@ A link to additional documentation for the element.
 ### deprecated
 Indicates that the declaration on which it appears is deprecated and will be removed from a future version of the library.
 
+The tag can be used without a value as a simple indicator that the declaration is deprecated. If a value is present for the tag, it is a message that should be included in the deprecation warning that any tooling creates to provide documentation for the intended replacement, if any.
+
 ```
 /*
 @deprecated
@@ -118,5 +120,15 @@ Indicates that the declaration on which it appears is deprecated and will be rem
 define function GetCondition(conditionId String)
 ...
 ```
+
+```
+/*
+@deprecated: Use the fluent function getCondition instead
+*/
+define function GetCondition(conditionId String)
+...
+```
+
+
 
 **Applicable on:** any top-level element
