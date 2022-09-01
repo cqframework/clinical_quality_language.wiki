@@ -31,18 +31,6 @@ Describes the author of the construct.
 
 **Applicable on:** any top-level element
 
-### description
-
-A short description of the construct.
-
-**Applicable on:** any top-level element
-
-### comment
-
-A longer comment.
-
-**Applicable on:** any top-level element
-
 ### code
 
 A code that provides meaning for the construct.
@@ -56,6 +44,41 @@ A code that provides meaning for the construct.
 On whether to use a slash, a hash, or a pipe, note that using a pipe is the mechanism used in code-valued parameters in FHIR search strings, however, hash is the mechanism used in [this](https://jira.hl7.org/browse/FHIR-30433) proposal, as well as FHIR Shorthand, and avoids the issue of ambiguous meaning of the pipe qualified value (canonical artifact version or code in the code system?)
 
 Discussed on CDS committee, maybe hash is more appropriate? (Not ambiguous)
+
+**Applicable on:** any top-level element
+
+### comment
+
+A longer comment.
+
+**Applicable on:** any top-level element
+
+### deprecated
+Indicates that the declaration on which it appears is deprecated and will be removed from a future version of the library.
+
+The tag can be used without a value as a simple indicator that the declaration is deprecated. If a value is present for the tag, it is a message that should be included in the deprecation warning that any tooling creates to provide documentation for the intended replacement, if any.
+
+```
+/*
+@deprecated
+*/
+define function GetCondition(conditionId String)
+...
+```
+
+```
+/*
+@deprecated: Use the fluent function getCondition instead
+*/
+define function GetCondition(conditionId String)
+...
+```
+
+**Applicable on:** any top-level element
+
+### description
+
+A short description of the construct.
 
 **Applicable on:** any top-level element
 
@@ -108,27 +131,3 @@ A link to additional documentation for the element.
 
 **Applicable on:** any top-level element
 
-### deprecated
-Indicates that the declaration on which it appears is deprecated and will be removed from a future version of the library.
-
-The tag can be used without a value as a simple indicator that the declaration is deprecated. If a value is present for the tag, it is a message that should be included in the deprecation warning that any tooling creates to provide documentation for the intended replacement, if any.
-
-```
-/*
-@deprecated
-*/
-define function GetCondition(conditionId String)
-...
-```
-
-```
-/*
-@deprecated: Use the fluent function getCondition instead
-*/
-define function GetCondition(conditionId String)
-...
-```
-
-
-
-**Applicable on:** any top-level element
