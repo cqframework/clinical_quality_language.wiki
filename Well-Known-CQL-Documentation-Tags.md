@@ -63,15 +63,15 @@ The tag can be used without a value as a simple indicator that the declaration i
 @deprecated
 */
 define function GetCondition(conditionId String)
-...
+  ...
 ```
 
 ```
 /*
-@deprecated: Use the fluent function getCondition instead
+@deprecated: Use the fluent function `getCondition` instead
 */
 define function GetCondition(conditionId String)
-...
+  ...
 ```
 
 **Applicable on:** any top-level element
