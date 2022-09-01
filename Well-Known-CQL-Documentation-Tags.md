@@ -108,3 +108,15 @@ A link to additional documentation for the element.
 
 **Applicable on:** any top-level element
 
+### deprecated
+Indicates that the declaration on which it appears is deprecated and will be removed from a future version of the library.
+
+```
+/*
+@deprecated
+*/
+define function GetCondition(conditionId String)
+...
+```
+
+**Applicable on:** any top-level element
