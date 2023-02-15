@@ -57,6 +57,7 @@ The projects are divided into two broad categories, tooling and content developm
 
 ### CQL Server-side Functionality
 
+* https://om.rs/productdashboard: OpenMRS Product Roadmap
 * https://github.com/samply/blaze: A FHIR® server with internal, fast CQL Evaluation Engine
 * https://github.com/dbcg/cqf-ruler: HAPI FHIR server plugin to enable CQL evaluation and Clinical Reasoning functionality
 * https://github.com/PheMA/cql-on-omop: Translates CQL (ELM) to OMOP for evaluation against an OHDSI repository
