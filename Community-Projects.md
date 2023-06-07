@@ -63,6 +63,7 @@ The projects are divided into two broad categories, tooling and content developm
 * https://github.com/PheMA/cql-on-omop: Translates CQL (ELM) to OMOP for evaluation against an OHDSI repository
 * https://github.com/DBCG/spark-cql-fhir: Demonstration of a Spark-CQL pipeline
 * https://github.com/IBM/FHIR: An open source FHIR server implementation that includes CQL and Clinical Reasoning functionality
+* https://github.com/google/cql-on-beam: Using Apache Beam to evaluate CQL libraries
 
 ### CQL Tooling
 
