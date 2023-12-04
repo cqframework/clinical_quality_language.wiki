@@ -9,7 +9,7 @@ The projects are divided into two broad categories, tooling and content developm
 
 ### CQL-to-ELM Translator and Formatter
 
-* https://github.com/cqframework/clinical_quality_language: CQL-to-ELM Translator
+* https://github.com/cqframework/clinical_quality_language: CQL-to-ELM Translator, Java CQL Engine
 
 ### JavaScript Execution Engine
 
@@ -21,10 +21,6 @@ The projects are divided into two broad categories, tooling and content developm
 ### CQL Translation Service
 
 * https://github.com/cqframework/cql-translation-service: RESTful service for translating CQL to ELM
-
-### Java Execution Engine
-
-* https://github.com/dbcg/cql_engine
 
 ### CQL-based Capabilities
 
