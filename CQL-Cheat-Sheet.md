@@ -325,7 +325,7 @@ define "Performed Encounters":
 
 [**Let clause**](https://cql.hl7.org/03-developersguide.html): to help introduce content that can be referenced within the scope of the query, they do not impact the type of the result unless referenced within a return clause.
 
-```
+```cql
 define "Medication Ingredients":
   "Medications" M
     let ingredients: GetIngredients(M.rxNormCode)
@@ -334,7 +334,7 @@ define "Medication Ingredients":
 
 [**Aggregate clause**](https://cql.hl7.org/03-developersguide.html): determines the overall result of the query. 
 
-```
+```cql
 define FactorialOfFive:
   ({ 1, 2, 3, 4, 5 }) Num
     aggregate Result starting 1: Result * Num
