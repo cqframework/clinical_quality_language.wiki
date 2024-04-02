@@ -97,14 +97,14 @@ The clauses described in the clauses section later must appear in the correct or
 ```
 Strings have single quotes (including string representation of code values)
 
-cql
+
 'John Doe', 'g/dl'
 'male'
-```cql
+
 
 Identifiers that include spaces or other non-alphnumeric characters have double quotes 
 
-```cql
+
 "Marital Status - Married" // A Concept declaration
 "SNOMED CT" // A CodeSystem declaration
 "Inpatient Encounters" // A defined expression
