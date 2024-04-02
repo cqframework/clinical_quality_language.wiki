@@ -26,7 +26,7 @@ using FHIR version '4.0.1'
 include FHIRCommon called FC
 ```
 
-4) [Parameter syntax](https://cql.hl7.org/02-authorsguide.html#parameters) -  CQL library can define zero or more parameters usint the `parameter` declaration. A parameter includes an alias name for a default value or data type that can be used throughout the code by that alias value.
+4) [Parameter syntax](https://cql.hl7.org/02-authorsguide.html#parameters) -  CQL library can define zero or more parameters using the `parameter` declaration. A parameter includes an alias name for a default value or data type that can be used throughout the code by that alias value.
 
 ```cql
 parameter MeasurementPeriod default Interval[@2013-01-01, @2014-01-01)
