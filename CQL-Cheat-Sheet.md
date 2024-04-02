@@ -94,7 +94,7 @@ The clauses described in the clauses section later must appear in the correct or
 
 ### [**Quotation Syntax**](https://cql.hl7.org/19-l-cqlsyntaxdiagrams.html#identifier) 
 
-```
+``` cql
 Strings have single quotes (including string representation of code values)
 
 
@@ -120,7 +120,7 @@ Interval(3,5] // An interval > 3 and <= 5
 
 2. Lists and Tuples use { }
 
-```cql
+`
 { 1, 2, 3 } union { 3, 4, 5 }
 
 ```cql
