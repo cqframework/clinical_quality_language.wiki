@@ -94,9 +94,10 @@ The clauses described in the clauses section later must appear in the correct or
 
 ### [**Quotation Syntax**](https://cql.hl7.org/19-l-cqlsyntaxdiagrams.html#identifier) 
 
+```
 Strings have single quotes (including string representation of code values)
 
-```cql
+cql
 'John Doe', 'g/dl'
 'male'
 ```cql
