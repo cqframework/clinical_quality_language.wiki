@@ -134,7 +134,7 @@ define "Info":
 
 CQL provides single-source queries to allow for the retrieval of data from a single source. The query in the example below returns "Ambulatory/ED Visit" encounters performed where the patient also has a condition of "Acute Pharyngitis" that overlaps after the period of the encounter. It will only return Encounters.
 
-```
+``` cql
 define Encounter Ambulatory
   [Encounter: "Ambulatory/ED Visit"] E
     with [Condition: "Acute Pharyngitis"] P
