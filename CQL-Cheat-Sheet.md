@@ -94,17 +94,17 @@ The clauses described in the clauses section later must appear in the correct or
 
 ### [**Quotation Syntax**](https://cql.hl7.org/19-l-cqlsyntaxdiagrams.html#identifier) 
 
-``` cql
+
 Strings have single quotes (including string representation of code values)
 
-
+``` cql
 'John Doe', 'g/dl'
 'male'
-
+```
 
 Identifiers that include spaces or other non-alphnumeric characters have double quotes 
 
-
+```cql
 "Marital Status - Married" // A Concept declaration
 "SNOMED CT" // A CodeSystem declaration
 "Inpatient Encounters" // A defined expression
@@ -117,13 +117,13 @@ Identifiers that include spaces or other non-alphnumeric characters have double 
 Interval[3,5) // An interval >= 3 and < 5
 Interval(3,5) // An interval > 3 and < 5
 Interval(3,5] // An interval > 3 and <= 5
+```
 
 2. Lists and Tuples use { }
 
-`
+``` cql
 { 1, 2, 3 } union { 3, 4, 5 }
 
-```cql
 define "Info": 
   Tuple { Name: 'Patrick', DOB: @2014-01-01 }
 ```
