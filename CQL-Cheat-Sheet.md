@@ -371,7 +371,7 @@ Count ({1, 2, 3, 4, 5})
 - Sum() 
 
 ```cql
-Sum({1,2,3,4} // returns the sum of values
+Sum({1,2,3,4}) // returns the sum of values
 ```
 
 - Indexing
