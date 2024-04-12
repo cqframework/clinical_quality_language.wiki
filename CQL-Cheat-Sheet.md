@@ -450,6 +450,7 @@ First({ 1, 2, 3, 4, 5 })
 
 ```cql
 { 1, 2, 3 } properly included in { 1, 2, 3 } // returns false because although each element is in the other list, the properly requires that one list be strictly larger than the other, as in the last two expressions.
+```
 
 3.  [Computing Lists](https://cql.hl7.org/02-authorsguide.html#computing-lists)
 
@@ -460,6 +461,7 @@ Distinct({ 1, 2, 3, 4, 4}) // returns { 1, 2, 3, 4, 5 }
 ```
 
 To combine lists with `union`. Union eliminates duplicates.
+
 ```cql
 { 1, 2, 3} union { 3, 4, 5 } // returns { 1, 2, 3, 4, 5 }
 ```
