@@ -50,7 +50,7 @@ valueset "Acute Pharyngitis": 'urn:oid:2.16.840.1.113883.3.464.1003.102.12.1011'
 
 ### [**Retrieve syntax**](https://cql.hl7.org/02-authorsguide.html#retrieve)
 
-The retrieve expression is the central construct for accessing clinical information within CQL. The retrieve in CQL has two main parts: first, the type part and second, the filter part.
+The retrieve expression is the central construct for accessing clinical information within CQL. The retrieve in CQL has four main parts: first, the type part and second, the filter part, function name and function.
 
 1) [the type part](https://cql.hl7.org/02-authorsguide.html#clinical-statement-structure) : identifies the type of data that is to be retrieved
 
@@ -62,8 +62,13 @@ The retrieve expression is the central construct for accessing clinical informat
 ```cql
 [Condition: "Acute Pharyngitis"\] where Acute Pharyngitis is the value set.
 ```
+3)[the function name] : the expression is given a name for its identification and possible reuse later on.
 
-3) [function](https://cql.hl7.org/02-authorsguide.html#statements) : A function in CQL is a named expression that is allowed to take any number of arguments. A function can be invoked directly by name. A colon must end the quoted identifier.
+```cql
+define "Inpatient Encounters"
+```
+
+4) [function](https://cql.hl7.org/02-authorsguide.html#statements) : A function in CQL is a named expression that is allowed to take any number of arguments. A function can be invoked directly by name. A colon must end the quoted identifier.
 
 ```cql
 define "Inpatient Encounters": 
