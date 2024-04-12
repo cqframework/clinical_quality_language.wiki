@@ -459,18 +459,19 @@ To eliminate duplicates.
 Distinct({ 1, 2, 3, 4, 4}) // returns { 1, 2, 3, 4, 5 }
 ```
 
-To combine lists (union eliminates duplicates).
+To combine lists with `union`. Union eliminates duplicates.
 ```cql
 { 1, 2, 3} union { 3, 4, 5 } // returns { 1, 2, 3, 4, 5 }
 ```
 
-To only return the elements that are in both lists.
+To only return the elements that are in both lists with `intersect`.
 
 ```cql
 { 1, 2, 3} intersect { 3, 4, 5} // returns { 3 }
 ```
 
-The flatten operation can flatten lists of lists.
+The flatten operation can flatten lists of lists with `flatten`.
+
 ```cql
 flatten { { 1, 2, 3 }, { 3, 4, 5 } } // returns { 1, 2, 3, 3, 4, 5 }
 ```
@@ -580,10 +581,19 @@ starts within 3 days of start (2014, 7, 11)
   where Interval[C.onsetDate, C.abatementDate] overlaps "Measurement Period"
 ```
 
-4. [Computing Intervals](https://cql.hl7.org/02-authorsguide.html#computing-intervals)\- Using `union`, `intersect,` `except` to compute intervals
+4. [Computing Intervals](https://cql.hl7.org/02-authorsguide.html#computing-intervals)\- 
+Using `union`, `intersect,` `except` to compute intervals
 
 ```cql
-Interval[1, 3] union Interval[3, 6]
+Interval[1, 3] union Interval[3, 6] // returns [1,6]
+```
+
+``` cql
+Interval[1, 4] intersect Interval[3, 6] // returns [3,4]
+```
+
+```cql
+Interval[1, 4] except Interval[3, 6] // returns [1,2]
 ```
 
 5. [Date Time Intervals](https://cql.hl7.org/02-authorsguide.html#datetime-intervals) 
