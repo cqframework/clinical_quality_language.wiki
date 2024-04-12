@@ -62,7 +62,7 @@ The retrieve expression is the central construct for accessing clinical informat
 ```cql
 [Condition: "Acute Pharyngitis"\] where Acute Pharyngitis is the value set.
 ```
-3)[the function name] : the expression is given a name for its identification and possible reuse later on.
+3)[[the function name](https://cql.hl7.org/02-authorsguide.html#retrieve)] : the expression is given a name for its identification and possible reuse later on.
 
 ```cql
 define "Inpatient Encounters"
