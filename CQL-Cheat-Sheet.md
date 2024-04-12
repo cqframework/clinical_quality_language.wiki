@@ -137,15 +137,23 @@ define "Info":
 
 ### [**Single-source queries**](https://cql.hl7.org/03-developersguide.html#queries-1) 
 
-CQL provides single-source queries to allow for the retrieval of data from a single source. The query in the example below returns "Ambulatory/ED Visit" encounters performed where the patient also has a condition of "Acute Pharyngitis" that overlaps after the period of the encounter. It will only return Encounters.
+CQL provides single-source queries to allow for the retrieval of data from a single source that returns a single source. The query in the example below returns "Ambulatory/ED Visit" encounters performed where the patient also has a condition of "Acute Pharyngitis" that overlaps after the period of the encounter. It will only return Encounters. 
 
 ``` cql
-define Encounter Ambulatory
+define Encounter Ambulatory:
   [Encounter: "Ambulatory/ED Visit"] E
     with [Condition: "Acute Pharyngitis"] P
       such that P.onset during A.period
         and P.abatement after end of A.period
 ```  
+
+CQL also provides single-source queries to allow for the retrieval of data from two sources and returns a single source. 
+
+```cql
+define "encounters": 
+ [Encounter] E with [Condition] C
+   with [Condition: "Acute Pharyngitis"] P
+```
 
 ### [**Multi-source queries**](https://cql.hl7.org/03-developersguide.html#multi-source-queries) 
 
@@ -275,18 +283,20 @@ Interval[3, 5)
 
 [**Where clause where exists + where not exists + exists**](https://cql.hl7.org/02-authorsguide.html#filtering) to filter retrieved data 
 
+1. Where : `Where` limits the set of results returned by the query
+
 ```cql
 define "Inpatient Encounters":
   ["Encounter": "Inpatient"] Encounter
   where Encounter.period during "Measurement Period"
 ```
-
+2. Where exists : The `exists` operator can be used to test whether a list contains any elements:
 ```cql
 define "Quantitative Laboratory Encounters ":
   [Encounter] E
     where exists (["Observation"] O)
 ```
-
+3. Where not exists : The `not exists` operator can be used to test whether or not a list contains any elements:
 ```cql
 define "Encounter Without Procedure ":
   [Encounter] E
