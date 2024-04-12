@@ -430,28 +430,39 @@ First({ 1, 2, 3, 4, 5 })
 { 1, 2, 3 } includes { 1, 2 } // returns true
 ```
 
+```cql
+{ 4, 5, 6 } included in { 1, 2, 3, 4, 5 } // returns false 
+```
+
+```cql
+{ 1, 2, 3 } properly includes { 1, 2, 3 } // returns false because although each element is in the other list, the properly requires that one list be strictly larger than the other, as in the last two expressions.
+```
+
+```cql
+{ 1, 2, 3 } properly included in { 1, 2, 3 } // returns false because although each element is in the other list, the properly requires that one list be strictly larger than the other, as in the last two expressions.
+
 3.  [Computing Lists](https://cql.hl7.org/02-authorsguide.html#computing-lists)
 
 To eliminate duplicates.
 
 ```cql
-Distinct({ 1, 2, 3, 4, 4})
+Distinct({ 1, 2, 3, 4, 4}) // returns { 1, 2, 3, 4, 5 }
 ```
 
 To combine lists (union eliminates duplicates).
 ```cql
-{ 1, 2, 3} union { 3, 4, 5 }
+{ 1, 2, 3} union { 3, 4, 5 } // returns { 1, 2, 3, 4, 5 }
 ```
 
 To only return the elements that are in both lists.
 
 ```cql
-{ 1, 2, 3} intersection { 3, 4, 5}
+{ 1, 2, 3} intersect { 3, 4, 5} // returns { 3 }
 ```
 
 The flatten operation can flatten lists of lists.
 ```cql
-flatten { { 1, 2, 3 }, { 3, 4, 5 } }
+flatten { { 1, 2, 3 }, { 3, 4, 5 } } // returns { 1, 2, 3, 3, 4, 5 }
 ```
 
 4. [Aggregate Operators](https://cql.hl7.org/02-authorsguide.html#aggregate-operators)
