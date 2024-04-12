@@ -81,7 +81,6 @@ A query construct often begins by introducing an alias for the primary source.
  
 ```cql
 ["Encounter": "Inpatient"] E
-
 where E.period during "Measurement Period"
 ```
 
@@ -128,7 +127,8 @@ Interval(3,5] // An interval > 3 and <= 5
 
 ``` cql
 { 1, 2, 3 } union { 3, 4, 5 }
-
+```
+```
 define "Info": 
   Tuple { Name: 'Patrick', DOB: @2014-01-01 }
 ```
@@ -406,7 +406,9 @@ singleton from { 1 }
 ```
 to obtain the index of a value within the list
 
+```cql
 IndexOf({'a', 'b', 'c' }, 'b')
+```
 
 to obtain the number of elements in a list
 
