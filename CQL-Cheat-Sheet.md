@@ -47,25 +47,30 @@ context Patient, context Practitioner, context Unfiltered
 ```cql
 valueset "Acute Pharyngitis": 'urn:oid:2.16.840.1.113883.3.464.1003.102.12.1011'
 ```
+```cql
+codesystem "LOINC": 'http://loinc.org'
+```
 
 ### [**Retrieve syntax**](https://cql.hl7.org/02-authorsguide.html#retrieve)
 
 The retrieve expression is the central construct for accessing clinical information within CQL. The retrieve in CQL has four main parts: first, the type part and second, the filter part, function name and function.
 
-1) [the type part](https://cql.hl7.org/02-authorsguide.html#clinical-statement-structure) : identifies the type of data that is to be retrieved
+1) [the function name](https://cql.hl7.org/02-authorsguide.html#retrieve): the expression is given a name for its identification and possible reuse later on.
+
+```cql
+define "Inpatient Encounters"
+```
+
+2) [the type part](https://cql.hl7.org/02-authorsguide.html#clinical-statement-structure) : identifies the type of data that is to be retrieved
 
 ```cql
 [Encounter]
 ```
-2) [the filter part](https://cql.hl7.org/02-authorsguide.html#filtering-with-terminology) : the retrieve expression allows the results to be filtered using terminology, including value sets, code systems, or by specifying a single code.
+
+3) [the filter part](https://cql.hl7.org/02-authorsguide.html#filtering-with-terminology) : the retrieve expression allows the results to be filtered using terminology, including value sets, code systems, or by specifying a single code.
 
 ```cql
 [Condition: "Acute Pharyngitis"\] where Acute Pharyngitis is the value set.
-```
-3) [the function name](https://cql.hl7.org/02-authorsguide.html#retrieve): the expression is given a name for its identification and possible reuse later on.
-
-```cql
-define "Inpatient Encounters"
 ```
 
 4) [function](https://cql.hl7.org/02-authorsguide.html#statements) : A function in CQL is a named expression that is allowed to take any number of arguments. A function can be invoked directly by name. A colon must end the quoted identifier.
@@ -104,14 +109,16 @@ Strings have single quotes (including string representation of code values)
 ``` cql
 'John Doe', 'g/dl'
 'male'
+'urn:oid:2.16.840.1.113883.3.560.100.2' // a Value Set OID declaration
 ```
 
-Identifiers that include spaces or other non-alphnumeric characters have double quotes 
+Identifiers and expression definitions. that include spaces or other non-alphnumeric characters have double quotes.  
 
 ```cql
 "Marital Status - Married" // A Concept declaration
 "SNOMED CT" // A CodeSystem declaration
-"Inpatient Encounters" // A defined expression
+valueset "Female Administrative Sex" // A Value Set declaration
+"Inpatient Encounters" // A defined expression a.k.a a function name
 ```  
 ### [**Bracket Syntax**](https://cql.hl7.org/19-l-cqlsyntaxdiagrams.html#identifier)
 
@@ -143,7 +150,7 @@ CQL provides single-source queries to allow for the retrieval of data from a sin
 define Encounter Ambulatory:
   [Encounter: "Ambulatory/ED Visit"] E
     with [Condition: "Acute Pharyngitis"] P
-      such that P.onset during A.period
+      such that P.onset during E.period
         and P.abatement after end of A.period
 ```  
 
@@ -281,9 +288,9 @@ Interval[3, 5)
 
 ## Query Clauses  
 
-[**Where clause where exists + where not exists + exists**](https://cql.hl7.org/02-authorsguide.html#filtering) to filter retrieved data 
+[**Where clause + where exists + where not exists**](https://cql.hl7.org/02-authorsguide.html#filtering) to filter retrieved data
 
-1. Where : `Where` limits the set of results returned by the query
+1. Where : `Where` limits the set of results returned by the query. 
 
 ```cql
 define "Inpatient Encounters":
