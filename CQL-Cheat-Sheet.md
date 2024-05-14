@@ -1,5 +1,7 @@
 # Foundation of CQL
 
+> NOTE: This is work in progress and should not be considered final content. We welcome feedback on the content here.
+
 CQL is a Health Level 7 Standard for the expression of clinical knowledge.  
 
 ## Syntax
