@@ -1,4 +1,4 @@
-# CQL Basics Cheat Sheet
+> NOTE: This is a work-in-progress, we welcome your feedback!
 
 ## [Values](https://cql.hl7.org/02-authorsguide.html#values)
 
