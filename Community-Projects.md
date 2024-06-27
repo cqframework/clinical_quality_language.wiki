@@ -7,7 +7,7 @@ The projects are divided into two broad categories, tooling and content developm
 
 ## Tooling
 
-### CQL-to-ELM Translator and Formatter
+### Java CQL-to-ELM Translator, Formatter, and Engine
 
 * https://github.com/cqframework/clinical_quality_language: CQL-to-ELM Translator, Java CQL Engine
 
@@ -16,7 +16,16 @@ The projects are divided into two broad categories, tooling and content developm
 * https://github.com/cqframework/cql-execution: Java-Script Execution Engine
 * https://github.com/cqframework/cql-exec-fhir: A FHIR data source provider for the CQL Execution framework
 * https://github.com/cqframework/cql-exec-vsac: A VSAC-enabled value set provider for the CQL Execution framework
-* https://github.com/cqframework/cql-exec-examples: Simple examples demonstrating how to use cql-execution, cql-exec-fhir, and cql-exec-vasc
+* https://github.com/cqframework/cql-exec-examples: Simple examples demonstrating how to use cql-execution, cql-exec-fhir, and cql-exec-vsac
+
+### Microsoft .NET CQL Support
+
+* https://github.com/FirelyTeam/firely-cql-sdk: This is NCQA's and Firely's official support SDK for working with [CQL](https://cql.hl7.org/) on the Microsoft .NET (dotnet) platform. It contains an engine for executing ELM, and/or turning the contents of an ELM file into a .NET assembly so it can be called statically.
+
+### Go CQL Support
+
+* https://github.com/google/cql: An experimental CQL execution engine for analyzing FHIR healthcare data at scale
+* https://github.com/google/cql/blob/main/cmd/cqlplay/README.md: An experimental web playground for CQL
 
 ### CQL Translation Service
 
