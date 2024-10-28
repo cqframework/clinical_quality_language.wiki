@@ -232,6 +232,8 @@ define "Foo Long": Foo<System.Long> // error; no overload of DoSomething of type
 
 From a tooling perspective, instantiating a generic type requires assessing the element declarations that use functions by replacing the type parameters with the type arguments and evaluating whether the function body would produce any errors.  If errors would be produced, that generic type specifier is not allowed in any context.
 
+Generic types necessitate a new `GenericTypeSpecifier` ELM type specifier type, which will replace `IntervalTypeSpecifier` and `ListTypeSpecifier`.  For backward compatibility with 1.5 engines, generic types other than `System.List` and `System.Interval` would be disallowed.
+
 ### Context definitions
 
 Models can define contexts.  This is the XML representation in the FHIR model:
