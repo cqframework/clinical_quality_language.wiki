@@ -300,11 +300,16 @@ contextFunction:
 Currently, the CQL specification defines a large number of [operators](https://cql.hl7.org/09-b-cqlreference.html).  These operators are assumed in tooling, but should be explicitly declared in the System model.  This will formalize the signatures in the CQL specification as actual functions, which will simplify tooling significantly because operators become the same as user-defined functions with special names.  For example:
 
 ```
-define function Add(left System.Integer, right System.Integer) returns System.Integer: external
+define operator Add(left System.Integer, right System.Integer) returns System.Integer: external
 define operator +(left System.Integer, right System.Integer): Add(left,right)
 ```
 
-This would formally declare the `System.Integer` overload of the [Add operator](https://cql.hl7.org/09-b-cqlreference.html#add).
+This would formally declare the `System.Integer` overload of the [Add operator](https://cql.hl7.org/09-b-cqlreference.html#add).  We would use the `operator` keyword here to take advantage of the globalness of functions.  If we declared `Add` using the `function` keyword, it would need to be called with a library prefix since it is not fluent, and that would not be backward compatible with existing usage of functional operators like `Add` in code.  The semantics of operators over functions is that their signatures are added to the scope of libraries that include libraries containing them, e.g.:
+```
+library Foo
+
+include System version '2.0.0' // adds all the operators defined in System into Foo's scope so they can be called without the System qualifier
+```
 
 Operators would be `FunctionDef` elements with special names, e.g.:
 ```xml
