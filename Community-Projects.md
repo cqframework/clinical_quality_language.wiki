@@ -49,7 +49,7 @@ The projects are divided into two broad categories, tooling and content developm
 * https://github.com/cqframework/atom-cql-support: Atom IDE plugin (deprecated, use the VS Code plugin instead)
 * https://github.com/cqframework/vscode-cql: VS Code IDE plugin
 * https://sandbox.cqlab.io/: Web-based CQL and clinical reasoning artifact authoring environment
-* https://cql.ruky.me: Web-based CQL and clinical reasoning artifact authoring environment ([Documentation](https://docs.google.com/document/d/1UPHdSGk8icUiDnm8RpGsv48t0IYNdyec7KP_HR0Ofwo/edit?usp=sharing)
+* https://thespark.dev: Web-based CQL and clinical reasoning artifact authoring environment ([Documentation](https://docs.thespark.dev)
 
 ### CDS Connect
 
