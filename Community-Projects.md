@@ -51,7 +51,14 @@ The projects are divided into two broad categories, tooling and content developm
 * https://sandbox.cqlab.io/: Web-based CQL and clinical reasoning artifact authoring environment
 * https://thespark.dev: Web-based CQL and clinical reasoning artifact authoring environment ([Documentation](https://docs.thespark.dev)
 
-### CDS Connect
+### CDS Connect Authoring Tool: Community Edition
+
+* https://github.com/preston/cds-connect-authoring-tool: Source repository, initially forked from AHRQ CDS Connect
+* https://foundry.hl7.org/products/2b9a2b2b-6956-4825-8737-6f72f8f78935: HL7 Foundry entry for the tool
+
+### CDS Connect (AHRQ)
+
+Note that the current state of this project is closed. The CDS Connect Authoring Tool has been forked as CDS Connect Authoring Tool: Community Edition. The artifacts that were available as part of CDS Connect repository have been archived.
 
 * https://cds.ahrq.gov/: Repository of CDS including CQL-based artifacts
 * https://cds.ahrq.gov/authoring/: CDS Authoring Tool capable of exporting FHIR-based CQL logic
