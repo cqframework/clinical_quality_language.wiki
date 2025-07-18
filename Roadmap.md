@@ -5,7 +5,7 @@
 
 ## Next (next 6 months)
 
-* Kotlin Multi-plaform for the translator
+* Kotlin Multi-platform for the translator
 * CQL 2.0 Features
 
 ## Later (next year)
