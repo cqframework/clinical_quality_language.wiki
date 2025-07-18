@@ -1,6 +1,7 @@
 ## Now (next 12 weeks)
 
 * Bug Fixes
+* Dynamic Model Info Support
 
 ## Next (next 6 months)
 
