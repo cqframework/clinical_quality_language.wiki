@@ -5,7 +5,7 @@ The [#1462](https://github.com/cqframework/clinical_quality_language/pull/1462) 
 
 ## Summary of changes for Java users
 
-The Java API surface of the translator remains largely the same, however some minor changes have been made to accommodate KMP conventions:
+The Java API of the translator remains largely the same, however some minor changes have been made to accommodate KMP conventions:
 
 * **Dependency management**
   * Previously, you needed to add `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` as extra dependencies to your project. These peer dependencies enabled the translator to load serialized ELM libraries and model info files at runtime, or write ELM output as XML or JSON. These are no longer required because the default multiplatform serialization functionality is now included with `cql-to-elm`. The `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` projects have been removed.
