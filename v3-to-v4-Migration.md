@@ -1,6 +1,6 @@
 This page outlines the changes to this repository that are included with the v4 release.
 
-The [#1462](https://github.com/cqframework/clinical_quality_language/pull/1462) pull request converted the `cql-to-elm` Java project and its dependencies to Kotlin Multiplatform (KMP). The new KMP project targets the JVM and JavaScript. In Java, the translator can be used practically in the same way as before (see the summary of changes below), while the new JS target makes it possible to convert CQL to ELM in the browser and Node.js.
+The [#1462](https://github.com/cqframework/clinical_quality_language/pull/1462) pull request converted the `cql-to-elm` Java project and its dependencies to Kotlin Multiplatform (KMP) targeting the JVM and JavaScript. The Java translator maintains feature parity with the previous version (see the summary of changes below), while the new JS target makes it possible to convert CQL to ELM in the browser and Node.js.
 
 
 ## Summary of changes for Java users
