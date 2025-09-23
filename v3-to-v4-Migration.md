@@ -5,82 +5,68 @@ The [#1462](https://github.com/cqframework/clinical_quality_language/pull/1462) 
 
 ## Summary of changes for Java users
 
-The Java API of the translator remains largely the same, however some changes have been made to accommodate KMP conventions:
+The Java API of the translator remains largely the same, however some changes have been made to accommodate KMP conventions.
 
-* **Dependency management**
-  * Previously, you needed to add `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` as extra dependencies to your project to enable the translator to load serialized ELM libraries and model info files at runtime, or write ELM output as XML or JSON. These are no longer required because the default multiplatform serialization functionality is now included with `cql-to-elm`. The `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` projects have been removed.
-  * For [`ucum-java`](https://github.com/FHIR/Ucum-java)-based unit validation to work in the translator on the JVM, you now need to add `ucum` as a dependency (a new project in this repository).
-* **Class and interface relocation, removals, and other API changes**
+### Dependency management
+* Previously, you needed to add `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` as extra dependencies to your project. This is no longer required because the default multiplatform serialization functionality is now included with `cql-to-elm`. The `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` projects have been removed.
+* For [`ucum-java`](https://github.com/FHIR/Ucum-java)-based unit validation to work in the translator on the JVM, you now need to add `ucum` as a dependency (a new project in this repository). Alternatively, you can provide your own implementation of the [`UcumService`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/ucum/UcumService.kt) interface.
 
-| Affected class or interface                            | Changes                                                                                                                                                                                    |
-|--------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `org.cqframework.cql.cql2elm.CqlTranslator`            | A new constructor overload additionally accepts an instance of `org.cqframework.cql.elm.serializing.ElmLibraryWriterProvider`, allowing you to inject a custom ELM serializer implementation   |
-| `org.cqframework.cql.cql2elm.LibraryManager`           | A new constructor overload additionally accepts an instance of `org.cqframework.cql.elm.serializing.ElmLibraryReaderProvider`, allowing you to inject a custom ELM deserializer implementation |
-| `org.cqframework.cql.elm.serializing.ElmLibraryWriter` | The new `write()` method accepts `kotlinx.io.Sink` instead of `java.io.Writer`.                                                                                                            |
-| `org.cqframework.cql.elm.serializing.ElmLibraryReader` | The new `read()` overloads accept `String` or `kotlinx.io.Source`                                                                                                                          |
-| `org.cqframework.cql.elm.tracking.Trackable` and `org.cqframework.cql.elm.tracking.TrackBack`                                                                                                                                     | Moved to `org.cqframework.cql.cql2elm.tracking.Trackable` and `org.cqframework.cql.cql2elm.tracking.TrackBack`                                                                                              |
-| `org.hl7.elm_modelinfo.r1.serializing.ModelInfoReader`, `org.hl7.elm_modelinfo.r1.serializing.ModelInfoReaderFactory`, `org.hl7.elm_modelinfo.r1.serializing.ModelInfoReaderProvider` | All replaced with a single multiplatform `org.hl7.elm_modelinfo.r1.serializing.parseModelInfoXml()` method |
+### Class and interface relocation, removals, and other API changes
+
+Notable changes, grouped by the affected class or interface:
+
+* [`CqlTranslator`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/CqlTranslator.kt):
+  * The `fromStream()` static method (all overloads) is replaced with `fromSource()` which accepts [`Source`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io/-source/) instead of Java `InputStream`.
+  * The `fromFile()` static method overloads now accept KMP [`Path`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io.files/-path/) instead of Java `File`.
+  * The `toXml()`, `toJson()`, `convertToXml()`, `convertToJson()` methods have new overloads that additionally accept an implementation of [`ElmLibraryWriterProvider`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/elm/src/commonMain/kotlin/org/cqframework/cql/elm/serializing/ElmLibraryWriterProvider.kt), allowing you to provide a custom ELM serializer.
+* [`LibraryManager`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/LibraryManager.kt):
+  * A new constructor overload additionally accepts an implementation of [`ElmLibraryReaderProvider`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/elm/src/commonMain/kotlin/org/cqframework/cql/elm/serializing/ElmLibraryReaderProvider.kt), allowing you to provide a custom ELM deserializer.
+* [`LibrarySourceProvider`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/LibrarySourceProvider.kt):
+  * The `getLibrarySource()` and `getLibraryContent()` methods now return [`Source`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io/-source/) instead of Java `InputStream`.
+* [`DefaultLibrarySourceProvider`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/DefaultLibrarySourceProvider.kt):
+  * The constructor accepts KMP [`Path`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io.files/-path/) instead of Java `Path`.
+* [`ElmLibraryWriter`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/elm/src/commonMain/kotlin/org/cqframework/cql/elm/serializing/ElmLibraryWriter.kt):
+  * The `write()` method accepts [`Sink`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io/-sink/) instead of Java `Writer`.
+* [`ElmLibraryReader`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/elm/src/commonMain/kotlin/org/cqframework/cql/elm/serializing/ElmLibraryReader.kt):
+  * The `read()` overloads accept `String` or [`Source`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io/-source/).
+* The `org.cqframework.cql.elm.tracking.(Trackable|TrackBack)` classes are moved to `org.cqframework.cql.cql2elm.tracking.(Trackable|TrackBack)`.
+* `ModelInfoReader`, `ModelInfoReaderFactory`, `ModelInfoReaderProvider` are all replaced with a single multiplatform [`parseModelInfoXml()`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql/src/commonMain/kotlin/org/hl7/elm_modelinfo/r1/serializing/XmlModelInfoReader.kt) method.
+* The `CqlTranslatorOptionsMapper.fromFile()` static method is replaced with [`CqlTranslatorOptions.fromFile()`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/CqlTranslatorOptions.kt) accepting [`Path`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io.files/-path/).
 
 
 ## `cql-to-elm`'s new KMP project structure
 
-One of the motivations for converting to KMP was to make the JavaScript version of the CQL compiler. The new JS variant is now built alongside the JVM version as part of the same `cql-to-elm` KMP project.
+One of the motivations for converting to KMP was to publish the JavaScript version of the CQL compiler. The new JS variant is now built alongside the JVM version as part of the same `cql-to-elm` KMP project.
 
-The JVM and JS variants use the same core CQL to ELM translator logic under `commonMain`. These include classes like `Cql2ElmVisitor` and `LibraryBuilder` which are platform-agnostic.
+The JVM and JS variants use the same core CQL to ELM translator logic under `commonMain`.
 
-Some of the original Java classes and interfaces like `CqlTranslator` and `LibrarySourceProvider` used Java I/O in their public APIs. To make the migration to v4 smoother for existing Java users, this entire functionality remains unchanged in the JVM target (under `jvmMain`), so methods like `CqlTranslator.fromFile()` continue to work as before. Where possible, the remaining, Java I/O-independent parts of these files were extracted into reusable `commonMain` classes like `BaseCqlTranslator`. In this case, the JVM-only `CqlTranslator` class extends `BaseCqlTranslator` and adds back the Java I/O-dependent methods.
+One of the main functionalities unique to the JVM is the automatic loading of `ModelInfoProvider`, `LibrarySourceProvider`, and `UcumService` implementations which relies on `ServiceLoader` and (for `ModelInfoProvider` and `LibrarySourceProvider`) works the same way as before. The JS variant requires you to register the providers explicitly when configuring the `ModelManager` and `LibraryManager`.
 
 
 ## Kotlin code generation and multiplatform serialization
 
-The previous version of the project used JAXB's xjc tool to generate Java classes from the ELM and ModelInfo XML schemas. The generated code was specific to the JVM and included JAXB annotations and methods for serialization and deserialization. At runtime, the translator used either JAXB or Jackson to read and write ELM and ModelInfo XML and JSON, depending on which of the `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` dependencies were included in the project. The translator relied on `ServiceLoader` to discover the implementations of the `ElmLibraryReaderProvider`, `ElmLibraryWriterProvider`, and `ModelInfoReaderProvider` interfaces to use for this purpose.
+The previous version of the project used JAXB's xjc tool to generate Java classes from the ELM and ModelInfo XML schemas. The generated code was specific to the JVM and included JAXB annotations and methods for serialization and deserialization. At run time, the translator used either JAXB or Jackson to read and write ELM and ModelInfo XML and JSON, depending on which of `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` were included. The translator relied on `ServiceLoader` to load the implementations of the `ElmLibraryReaderProvider`, `ElmLibraryWriterProvider`, and `ModelInfoReaderProvider` interfaces to use for this purpose.
 
-In v4, a custom plugin is used to generate pure-Kotlin ELM and model info classes (from the same XML schemas) which do not depend on JAXB but otherwise have the same structure as the previous Java classes. Runtime parsing and writing of XML is now handled by the custom multiplatform XML methods, while `kotlinx.serialization` is used for JSON. This functionality is available in the translator by default, so no peer dependencies are required.
+In v4, a custom plugin is used to generate pure-Kotlin ELM and model info classes (from the same XML schemas) which do not depend on JAXB but otherwise have the same structure as the previous Java classes. Runtime parsing and writing of XML is now handled by the custom multiplatform XML methods, while [`kotlinx.serialization`](https://github.com/Kotlin/kotlinx.serialization) is used for JSON. This functionality is available in the translator by default, so no peer dependencies are required.
 
-In case you need to customize the serialization behavior for ELM, you can use the new constructor overloads of `CqlTranslator` and `LibraryManager` to provide your own `ElmLibraryReaderProvider` and `ElmLibraryWriterProvider` implementations.
-
-
-## `ModelInfoProvider` and `LibrarySourceProvider` discovery (JVM only)
-
-`ServiceLoader`-based discovery of `ModelInfoProvider` and `LibrarySourceProvider` implementations works on the JVM the same way as before.
+In case you need to customize the serialization behavior for ELM, you can use the new overloads of the `CqlTranslator` methods and `LibraryManager` constructor to provide your own `ElmLibraryReaderProvider` and `ElmLibraryWriterProvider` implementations.
 
 
 ## The new CQL compiler for JavaScript environments
 
-The JS variant of the compiler is currently in beta, and its API may change in a backwards-incompatible way before reaching a stable release. The goal is to provide an API that is similar to the Java API, while accommodating the differences between the two platforms.
+The JS variant of the compiler is currently in beta, and its API may change in a backwards-incompatible way before reaching a stable release. The end goal is, however, to have the common API across both the JVM and JS variants with minimal differences.
 
-Here is a simple example of how the JS compiler can be used currently:
+Here is a simple example of using the JS compiler to translate a CQL library to ELM:
 
 ```js
-import { LibraryManager, CqlTranslator } from "cql-all-cql-to-elm";
+import {ModelManager, LibraryManager, CqlTranslator} from "@cqframework/cql/cql-to-elm";
 
-const getModelXml = (id, system, version) => {
-  // Your implementation of model info provider returning a string with
-  // the XML content of the requested model info, or null if not found.
-}
-
-const getLibraryCql = (id, system, version) => {
-  // Your implementation of library source provider returning a string
-  // with the CQL source of the included library.
-}
-
-const validateUnit = (unit) => {
-  // Your implementation of unit validation returning null if the unit
-  // is valid, or a string with an error message if not.
-}
-
-const libraryManager = new LibraryManager(
-  getModelXml,
-  getLibraryCql,
-  validateUnit
-)
-
-const cqlTranslator = new CqlTranslator(
-  cqlText, // CQL source as a string
-  libraryManager
-)
-
-const elmJson = cqlTranslator.toJson()
+const modelManager = new ModelManager();
+// Register the necessary model info providers with the model manager here
+const libraryManager = new LibraryManager(modelManager);
+// Register the necessary library source providers with the library manager here
+const cqlTranslator = CqlTranslator.fromText("library Test version '1.0.0'", libraryManager);
+const elmJson = cqlTranslator.toJson();
 ```
 
 A more complete example, including how to set up a web app that uses the JS compiler, can be found in `Src/js/cql-to-elm-ui`.
