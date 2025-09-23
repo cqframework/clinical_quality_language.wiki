@@ -54,7 +54,7 @@ In case you need to customize the serialization behavior for ELM, you can use th
 
 ## The new CQL compiler for JavaScript environments
 
-The JS variant of the compiler is currently in beta, and its API may change in a backwards-incompatible way before reaching a stable release. The end goal is, however, to have the common API across both the JVM and JS variants with minimal differences.
+The JS variant of the compiler is currently in beta, and its API may change in a backwards-incompatible way before reaching a stable release. The end goal is, however, to have the common API across the JVM and JS variants with minimal differences.
 
 Here is a simple example of using the JS compiler to translate a CQL library to ELM:
 
