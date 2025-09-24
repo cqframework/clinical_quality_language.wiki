@@ -69,4 +69,4 @@ const cqlTranslator = CqlTranslator.fromText("library Test version '1.0.0'", lib
 const elmJson = cqlTranslator.toJson();
 ```
 
-A more complete example, including how to set up a web app that uses the JS compiler, can be found in `Src/js/cql-to-elm-ui`.
+A more complete example, including how to set up a web app that uses the JS compiler, can be found in [`Src/js/cql-to-elm-ui`](https://github.com/cqframework/clinical_quality_language/tree/master/Src/js/cql-to-elm-ui).
