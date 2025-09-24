@@ -31,7 +31,7 @@ Notable changes, grouped by the affected class or interface:
   * The `read()` overloads accept `String` or [`Source`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io/-source/).
 * The `org.cqframework.cql.elm.tracking.(Trackable|TrackBack)` classes are moved to `org.cqframework.cql.cql2elm.tracking.(Trackable|TrackBack)`.
 * `ModelInfoReader`, `ModelInfoReaderFactory`, `ModelInfoReaderProvider` are all replaced with a single multiplatform [`parseModelInfoXml()`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql/src/commonMain/kotlin/org/hl7/elm_modelinfo/r1/serializing/XmlModelInfoReader.kt) method.
-* The `CqlTranslatorOptionsMapper.fromFile()` static method is replaced with [`CqlTranslatorOptions.fromFile()`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/CqlTranslatorOptions.kt) accepting [`Path`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io.files/-path/).
+* The `CqlTranslatorOptionsMapper.fromFile()` static method is replaced with [`CqlTranslatorOptions.fromFile()`](https://github.com/cqframework/clinical_quality_language/blob/feature-kotlin/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/CqlTranslatorOptions.kt) accepting KMP [`Path`](https://kotlinlang.org/api/kotlinx-io/kotlinx-io-core/kotlinx.io.files/-path/).
 
 
 ## `cql-to-elm`'s new KMP project structure
