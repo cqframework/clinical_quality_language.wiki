@@ -59,7 +59,7 @@ The JS variant of the compiler is currently in beta, and its API may change in a
 Here is a simple example of using the JS compiler to translate a CQL library to ELM:
 
 ```js
-import {ModelManager, LibraryManager, CqlTranslator} from "@cqframework/cql/cql-to-elm";
+import { ModelManager, LibraryManager, CqlTranslator } from "@cqframework/cql/cql-to-elm";
 
 const modelManager = new ModelManager();
 // Register the necessary model info providers with the model manager here
