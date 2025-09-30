@@ -8,6 +8,7 @@ The [#1462](https://github.com/cqframework/clinical_quality_language/pull/1462) 
 The Java API of the translator remains largely the same, however some changes have been made to accommodate KMP conventions.
 
 ### Dependency management
+* Starting with v4, the releases will be published under the new `org.cqframework` group ID on Maven Central.
 * Previously, you needed to add `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` as extra dependencies to your project. This is no longer required because the default multiplatform serialization functionality is now included with `cql-to-elm`. The `elm-(jackson|jaxb)` and `model-(jackson|jaxb)` projects have been removed.
 * For [`ucum-java`](https://github.com/FHIR/Ucum-java)-based unit validation to work in the translator on the JVM, you now need to add `ucum` as a dependency (a new project in this repository). Alternatively, you can provide your own implementation of the [`UcumService`](https://github.com/cqframework/clinical_quality_language/blob/master/Src/java/cql-to-elm/src/commonMain/kotlin/org/cqframework/cql/cql2elm/ucum/UcumService.kt) interface.
 
