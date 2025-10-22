@@ -19,7 +19,7 @@ val lcov =
   )
 ```
 
-When the `EnableCoverageCollection` option is active, the engine's evaluation visitor keeps track of which ELM expressions it visited. To generate the CQL line coverage report, the engine combines the visit counts with the `locator` information from the ELM nodes. This means that CQL coverage reports can only be created for ELM libraries compiled with the `EnableLocators` option enabled.
+When the `EnableCoverageCollection` option is active, the engine's evaluation visitor keeps track of which ELM expressions it visited. To generate the CQL line coverage report, the engine combines the visit counts with the `locator` information from the ELM nodes. This means that CQL coverage information can only be reported for ELM libraries compiled with the `EnableLocators` option enabled.
 
 The `lcov.info` output can be used with LCOV tools to generate summaries or HTML reports:
 
