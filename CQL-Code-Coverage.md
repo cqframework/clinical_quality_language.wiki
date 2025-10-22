@@ -1,5 +1,3 @@
-# CQL Code Coverage
-
 The engine can collect and report CQL code coverage information for executed libraries. The generated coverage report shows which lines of CQL were reached (visited) during evaluation and reflects which statements and expressions were executed.
 
 Here is an example of how to generate an LCOV coverage report:
