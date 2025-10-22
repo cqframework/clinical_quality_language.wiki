@@ -9,7 +9,7 @@ engine.state.engineOptions.add(CqlEngine.Options.EnableCoverageCollection)
 // Evaluate the libraries as usual
 engine.evaluate("Tests")
 
-// Export the LCOV report as a string
+// Export the LCOV content as a string
 val lcov =
   engine.state.globalCoverage.exportLcovInfo(
     listOf(
