@@ -76,6 +76,10 @@ val defaultNamespaces = mapOf(
   ...
 )
 
+// Maps the prefixes to namespace URIs encountered in the XML. Populated
+// by the toXmlElement() method below.
+val collectedNamespaces = mutableMapOf<String, String>()
+
 val xmlElement = elmNode.toXmlElement(
   rootTagName,
   false,
