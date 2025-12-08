@@ -52,6 +52,39 @@ In v4, a custom [plugin](https://github.com/cqframework/clinical_quality_languag
 
 In case you need to customize the serialization behavior for ELM, you can use the new overloads of the `CqlTranslator` methods and `LibraryManager` constructor to provide your own `ElmLibraryReaderProvider` and `ElmLibraryWriterProvider` implementations.
 
+### XML and JSON serialization API
+
+The [#1653](https://github.com/cqframework/clinical_quality_language/pull/1653) exposes the default, multiplatform serialization methods of individual ELM elements (internal in the initial v4 release). This allows users to serialize pieces of ELM trees and not only full ELM libraries.
+
+To convert an ELM node to a JSON string, use:
+
+```kt
+val str = elmNode.toJsonObject(false).toString()
+```
+
+To generate an XML string, use:
+
+```kt
+// Sets the root tag name to be used in the output.
+val rootTagName = QName("http://www.example.org/myns", "myelm")
+
+// Pre-defines the preferred prefixes for namespace URIs in the output
+// when those URIs are encountered during serialization.
+val defaultNamespaces = mapOf(
+  "" to "http://www.example.org/", // will become the default namespace
+  "myns" to "http://www.example.org/myns",
+  ...
+)
+
+val xmlElement = elmNode.toXmlElement(
+  rootTagName,
+  false,
+  collectedNamespaces,
+  defaultNamespaces,
+)
+
+val xmlString = toXmlString(xmlElement, collectedNamespaces)
+```
 
 ## The new CQL compiler for JavaScript environments
 
