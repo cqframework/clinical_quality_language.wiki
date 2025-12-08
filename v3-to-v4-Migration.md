@@ -54,7 +54,7 @@ In case you need to customize the serialization behavior for ELM, you can use th
 
 ### XML and JSON serialization API
 
-The [#1653](https://github.com/cqframework/clinical_quality_language/pull/1653) exposes the default, multiplatform serialization methods of individual ELM elements (internal in the initial v4 release). This allows users to serialize pieces of ELM trees and not only full ELM libraries.
+The [#1653](https://github.com/cqframework/clinical_quality_language/pull/1653) pull request exposes the default, multiplatform serialization methods of individual ELM elements (internal in the initial v4 release). This allows users to serialize pieces of ELM trees and not only full ELM libraries.
 
 To convert an ELM node to a JSON string, use:
 
