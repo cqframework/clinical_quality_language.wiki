@@ -1,3 +1,5 @@
+Example usage of `CqlEngine.evaluate()` function:
+
 ```kt
 val evaluationResults = engine.evaluate {
     // Evaluates all expressions from the referenced library
