@@ -2,12 +2,11 @@
 
 * Bug Fixes
 * Dynamic Model Info Support
+* Kotlin Multi-platform for the engine
 
 ## Next (next 6 months)
 
-* Kotlin Multi-platform for the translator
 * CQL 2.0 Features
 
-## Later (next year)
+## Later (next 12 months)
 
-* Kotlin Multi-platform for the engine
