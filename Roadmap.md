@@ -1,8 +1,10 @@
 ## Now (next 12 weeks)
 
-* Bug Fixes
+* Bug Fixes (It is helpful to indicate priority on submitted issues so we can prioritize these)
 * Dynamic Model Info Support
+    * The ability to automatically derive model info from IGs (so they don't have to be published with the ModelInfo)
 * Kotlin Multi-platform for the engine
+    * Engine code is already converted to Kotlin, but we are in the process of building a FHIR provider using this: https://github.com/google/kotlin-fhir
 
 ## Next (next 6 months)
 
