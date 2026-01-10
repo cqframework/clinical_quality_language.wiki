@@ -51,3 +51,7 @@ Lib1.expr2 = 19
 When caching is enabled and the same expression is evaluated multiple times, only the first evaluation appears in the trace. The trace frames are derived from activation frame stacks and only the first evaluation generates an activation frame.
 
 The formatting of the printed trace isn't too fancy at this stage.
+
+## Next steps
+
+- [ ] Remove `DebugResult`.
