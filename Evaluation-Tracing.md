@@ -2,7 +2,7 @@
 
 An evaluation trace shows which expressions and functions were evaluated when `engine.evaluate()` was called, along with their inputs (function arguments) and outputs (intermediate evaluation results).
 
-The trace is structured as a tree of frames, with each frame representing an evaluated expression or function, starting with the entrypoint expression or function call. When multiple entrypoint expressions are executed in a single `engine.evaluate()` call, there are multiple top-level frames in the trace.
+The trace is structured as a tree of frames, with each frame representing an evaluated expression or function, starting with the entrypoint expression or function call. When multiple entrypoint expressions are batch-executed in a single `engine.evaluate()` call, there are multiple top-level frames in the trace. Backtraces (included in `CqlException`s) use the same frame structure with the leaf frame representing the inner ELM node that failed to evaluate.
 
 To enable evaluation tracing, add `EnableTracing` to engine options before calling `engine.evaluate()`. Tracing is disabled by default to avoid performance and memory overhead.
 
@@ -48,9 +48,8 @@ Lib1.expr2 = 19
 
 ## Current limitations
 
-When caching is enabled and the same expression is evaluated multiple times, only the first evaluation appears in the trace. The trace frames are derived from activation frame stacks and only the first evaluation generates an activation frame.
-
-The formatting of the printed trace isn't too fancy at this stage.
+* When caching is enabled and the same expression is evaluated multiple times, only the first evaluation appears in the trace. The trace frames are derived from activation frame stacks and only the first evaluation generates an activation frame.
+* The formatting of the printed trace isn't too fancy at this stage.
 
 ## Next steps
 
