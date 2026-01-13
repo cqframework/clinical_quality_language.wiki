@@ -18,7 +18,7 @@ The `evaluate { ... }` block can have multiple `library(...) { ... }` sub-blocks
 
 ## Full-library evaluation
 
-If `expressions(...)` is never executed within a library block or if `library(...)` is specified without a block, all expressions in that library will be evaluated. You can mix and match full-library evaluations with specific expression evaluations in the same `evaluate { ... }` block.
+If `expressions(...)` is never executed within a library block or if `library(...)` doesn't have a block, all expressions in that library will be evaluated. You can mix and match full-library evaluations with specific expression evaluations in the same `evaluate { ... }` block.
 
 
 ## Evaluating specific expressions from a library
