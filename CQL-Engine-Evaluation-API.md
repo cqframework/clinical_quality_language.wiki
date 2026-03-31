@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is being moved to `Src/java/engine/evaluation-api.md` in https://github.com/cqframework/clinical_quality_language/pull/1713.
+> This page is being moved to `Src/java/engine/evaluation-api.md` in [#1713](https://github.com/cqframework/clinical_quality_language/pull/1713).
 
 `CqlEngine.evaluate()` allows you to execute CQL libraries and expressions/functions within those libraries.
 
