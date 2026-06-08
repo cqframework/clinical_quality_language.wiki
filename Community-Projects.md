@@ -50,11 +50,12 @@ The projects are divided into two broad categories, tooling and content developm
 * https://github.com/cqframework/vscode-cql: VS Code IDE plugin
 * https://sandbox.cqlab.io/: Web-based CQL and clinical reasoning artifact authoring environment
 * https://thespark.dev: Web-based CQL and clinical reasoning artifact authoring environment ([Documentation](https://docs.thespark.dev)
+* https://reason.health/articles/introducing-rh-skills: Agentic framework for computable knowledge from Reason Health
 
 ### CDS Connect Authoring Tool: Community Edition
 
-* https://github.com/preston/cds-connect-authoring-tool: Source repository, initially forked from AHRQ CDS Connect
-* https://foundry.hl7.org/products/2b9a2b2b-6956-4825-8737-6f72f8f78935: HL7 Foundry entry for the tool
+* https://cqlstudio.com/: Integrated Development Environment for CQL-based knowledge artifact development
+* https://studio.quality.hl7.org/: HL7 Foundry entry for CQL Studio
 
 ### CDS Connect (AHRQ)
 
@@ -66,7 +67,11 @@ Note that the current state of this project is closed. The CDS Connect Authoring
 
 ### CQL Testing
 
-* https://github.com/AHRQ-CDS/CQL-Testing-Framework
+* https://github.com/AHRQ-CDS/CQL-Testing-Framework Java-script CQL Testing Framework
+* https://github.com/cqframework/cql-tests Specification test cases to establish and demonstrate engine capability and conformance
+* https://github.com/cqframework/cql-tests-runner Simple JavaScript runner for the cql-tests
+* https://github.com/cqframework/cql-tests-results Repository for engines to report testing results
+* https://github.com/carreraGroup/cqf-bench CQFramework Benchmarking suite from Carrera Group
 
 ### CQL Server-side Functionality
 
@@ -90,6 +95,16 @@ The projects listed here provide a catalog of known CQF-related content developm
 ### CQF Common
 
 * [CQF Common](http://github.com/cqframework/cqf) - Common CQF Assets (FHIRHelpers, FHIR-ModelInfo, etc) ([published](http://fhir.org/guides/cqf/common))
+* [Using CQL With FHIR](https://hl7.org/fhir/uv/cql) - Latest version of FHIRHelpers, FHIR-ModelInfo, and FHIRCommon and FHIR-based authoring guidance
+* [CQL US Common](https://hl7.org/fhir/us/cql) - USCoreCommon, USCoreElements, and US-based authoring patterns
+
+### Digital Quality Measures
+
+* [dQM CMS 2026](https://github.com/cqframework/dqm-content-cms-2026) - Latest Digital Quality Measure draft content for testing and connectathon support of advanced quality reporting features ([CI Build](https://build.fhir.org/ig/cqframework/dqm-content-cms-2026/))
+* [dQM CMS 2025](https://github.com/cqframework/dqm-content-cms-2025) - Draft CMS 2025AU content refactored to use the USQualityCore 0.1.0-cibuild, and US Core 6.1.0-derived models ([CI Build](https://build.fhir.org/ig/cqfmamework/dqm-content-cms-2025/))
+* [dQM CMS QICore 2025](https://github.com/cqframework/dqm-content-qicore-2025) - Draft CMS 2025AU content as exported from MADiE using QICore 6.0.0 ([CI Build](http://build.fhir.org/ig/cqframework/dqm-content-qicore-2025))
+* [dQM Content](https://github.com/cqframework/ecqm-content) - Full index of FHIR-based Quality Measure draft, testing, and connectathon content
+
 
 ### Opioid Prescribing Guideline
 
@@ -113,7 +128,8 @@ The projects listed here provide a catalog of known CQF-related content developm
 
 ### WHO SMART Guidelines
 
-* [WHO Core](https://github.com/WorldHealthOrganization/smart-core)
+* [WHO Base](https://github.com/WorldHealthOrganization/smart-base)
+* [WHO Base Clinical](https://github.com/WorldHealthOrganization/smart-base-clinical)
 * [WHO Antenatal Care](https://github.com/WorldHealthOrganization/smart-anc)
 * [WHO Family Planning](https://github.com/WorldHealthOrganization/smart-fp)
 * [WHO Sexually Transmitted Infections](https://github.com/WorldHealthOrganization/smart-sti)
