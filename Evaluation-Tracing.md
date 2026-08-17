@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is being moved to `engine/evaluation-tracing.md` in [#1826](https://github.com/cqframework/clinical_quality_language/pull/1826).
+
 [#1633](https://github.com/cqframework/clinical_quality_language/pull/1663) added support for recording and outputting evaluation traces. This is useful for debugging or understanding how specific results were derived.
 
 An evaluation trace shows which expressions and functions were evaluated when `engine.evaluate()` was called, along with their inputs (function arguments) and outputs (intermediate evaluation results).
