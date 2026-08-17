@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is being moved to `engine/cql-code-coverage.md` in [#1826](https://github.com/cqframework/clinical_quality_language/pull/1826).
+
 The engine can collect and report CQL code coverage information for executed libraries. The generated coverage report shows which lines of CQL were reached (visited) during evaluation and reflects which statements and expressions were executed.
 
 Here is an example of how to generate an LCOV coverage report:
