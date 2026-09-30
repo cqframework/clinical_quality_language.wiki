@@ -1,20 +1,20 @@
 ## Latest (last 12 weeks)
 
-* Release 4.6.0 - Bug fixes
-* Release 4.5.0
-    * Skip version check when loaded source library does not declare a version (Was an issue with Loading US CQL v1 NPM content)
-    * Engine KMP and JavaScript
-* Release 4.4.0
-    * Bug fixes
-    * Version uplifts (especially HAPI 8.8.0)
-* Release 4.3.0
-    * Unit conversion support in equality, comparison, and arithmetic operators
-    * Build enhancements
+* Release 5.3.0
+    * Translator and engine performance improvements
+* Release 5.2.0
+    * Bug fixes and integration improvements
+    * Continued enhancement of KMP/JS support
+    * Support for arbitrary UCUM units
+* Release 5.1.0
+    * Numerous engine bug fixes (passing cql-tests)
+* Release 5.0.0
+    * KMP/JS support refactor for engine providers
 
 ## Now (next 12 weeks)
 
 * Bug Fixes
-    * DQIC is a big driver here (engine parity with JS, .NET, other industry engines)
+    * prioritizing md-impact-tracking translator issues
     * US Quality Core support (not the model info, but a warning in retrieves that has arisen from the refactoring (#1714))
 
 ## Next (next 6 months)
