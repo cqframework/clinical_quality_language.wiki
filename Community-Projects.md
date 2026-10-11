@@ -100,21 +100,25 @@ The projects listed here provide a catalog of known CQF-related content developm
 
 ### Digital Quality Measures
 
-* [dQM CMS 2026](https://github.com/cqframework/dqm-content-cms-2026) - Latest Digital Quality Measure draft content for testing and connectathon support of advanced quality reporting features ([CI Build](https://build.fhir.org/ig/cqframework/dqm-content-cms-2026/))
-* [dQM CMS 2025](https://github.com/cqframework/dqm-content-cms-2025) - Draft CMS 2025AU content refactored to use the USQualityCore 0.1.0-cibuild, and US Core 6.1.0-derived models ([CI Build](https://build.fhir.org/ig/cqfmamework/dqm-content-cms-2025/))
-* [dQM CMS QICore 2025](https://github.com/cqframework/dqm-content-qicore-2025) - Draft CMS 2025AU content as exported from MADiE using QICore 6.0.0 ([CI Build](http://build.fhir.org/ig/cqframework/dqm-content-qicore-2025))
+* [CMS Draft Measure Developer Guidance](https://build.fhir.org/ig/cqframework/cms-qmd/patterns.html) - Draft implementation guide containing measure developer patterns and guidance for authoring US Quality Core measure specifications in CQL.
 * [dQM Content](https://github.com/cqframework/ecqm-content) - Full index of FHIR-based Quality Measure draft, testing, and connectathon content
-
+    * [dQM CMS 2026](https://github.com/cqframework/dqm-content-cms-2026) - Latest Digital Quality Measure draft content for testing and connectathon support of advanced quality reporting features ([CI Build](https://build.fhir.org/ig/cqframework/dqm-content-cms-2026/))
+    * [dQM CMS 2025](https://github.com/cqframework/dqm-content-cms-2025) - Draft CMS 2025AU content refactored to use the USQualityCore 0.1.0-cibuild, and US Core 6.1.0-derived models ([CI Build](https://build.fhir.org/ig/cqfmamework/dqm-content-cms-2025/))
+    * [dQM CMS QICore 2025](https://github.com/cqframework/dqm-content-qicore-2025) - Draft CMS 2025AU content as exported from MADiE using QICore 6.0.0 ([CI Build](http://build.fhir.org/ig/cqframework/dqm-content-qicore-2025))
+* **Open Quality** (https://github.com/FHIR-IQ/openquality, site [https://openquality.vercel.app](https://openquality.vercel.app/)) is an open, MIT-licensed, community-owned corpus of healthcare quality measures. You can publish a measure in CQL, SQL, or SQL-on-FHIR; it's validated against tiered conformance levels; and the part I most want to build each measure carries a typed record of interpretation issues, defects, and test cases, so "known issues for CMS122" becomes a query instead of tribal knowledge.
 
 ### Opioid Prescribing Guideline
 
-* [Opioid Milligram Morphine Equivalent Calculator](https://github.com/cqframework/opioid-mme-r4) ([published](http://fhir.org/guides/cdc/opioid-mme-r4))
-* [Opioid Prescribing Implementation Guide (STU3)](https://github.com/cqframework/opioid-cds)
-* [Opioid Prescribing Implementation Guide (R4)](https://github.com/cqframework/opioid-cds-r4)
+* [Opioid Milligram Morphine Equivalent Calculator](http://fhir.org/guides/cdc/opioid-mme-r4)
+* [Opioid Prescribing Implementation Guide (R4)](http://fhir.org/guides/cdc/opioid-cds)
 
 ### Pain Management Summary
 
 * [AHRQ CDS Connect Pain Management Summary](https://github.com/AHRQ-CDS/AHRQ-CDS-Connect-PAIN-MANAGEMENT-SUMMARY)
+
+### Cervical Cancer Screening
+
+* [CCSM-CDS](https://ccsm-cds-tools.github.io/) - Cervical Cancer Screening and Management Clinical Decision Support
 
 ### Lung Cancer Screening
 
@@ -128,8 +132,8 @@ The projects listed here provide a catalog of known CQF-related content developm
 
 ### WHO SMART Guidelines
 
-* [WHO Base](https://github.com/WorldHealthOrganization/smart-base)
-* [WHO Base Clinical](https://github.com/WorldHealthOrganization/smart-base-clinical)
+* [WHO Base](https://smart.who.int/base/)
+* [WHO Base Clinical](https://smart.who.int/base-clinical/)
 * [WHO Antenatal Care](https://github.com/WorldHealthOrganization/smart-anc)
 * [WHO Family Planning](https://github.com/WorldHealthOrganization/smart-fp)
 * [WHO Sexually Transmitted Infections](https://github.com/WorldHealthOrganization/smart-sti)
