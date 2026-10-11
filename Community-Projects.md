@@ -52,7 +52,9 @@ The projects are divided into two broad categories, tooling and content developm
 * https://thespark.dev: Web-based CQL and clinical reasoning artifact authoring environment ([Documentation](https://docs.thespark.dev)
 * https://reason.health/articles/introducing-rh-skills: Agentic framework for computable knowledge from Reason Health
 
-### CDS Connect Authoring Tool: Community Edition
+### CQL Studio
+
+fka: CDS Connect Authoring Tool: Community Edition
 
 * https://cqlstudio.com/: Integrated Development Environment for CQL-based knowledge artifact development
 * https://studio.quality.hl7.org/: HL7 Foundry entry for CQL Studio
